@@ -73,7 +73,7 @@ LOCAL_MODEL_DIR = BASE_DIR / "saved_model"
 # 云端模型仓库名称
 HF_MODEL_ID = os.getenv(
     "HF_MODEL_ID",
-    "odessyues/distilbert-sentiment-model"
+    "odessyues/distilbert_sentiment_model"
 )
 
 # 优先加载本地模型
